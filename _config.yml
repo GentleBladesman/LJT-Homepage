@@ -11,7 +11,7 @@ repository               : "GentleBladesman/LJT-Homepage"
 
 # Site author
 author:
-  avatar           : "profile.png"
+  avatar           :
   name             : "Junteng Liu"
   pronouns         :
   bio              : "First-year PhD candidate at HKUST NLP Group"
